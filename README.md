@@ -22,4 +22,4 @@ Precompiled artifacts are attached to each GitHub Release alongside `checksums.s
 
 ## License
 
-All release assets are licensed under the Desert Ant Labs Source-Available License. See [LICENSE.md](LICENSE.md) and [https://license.desertant.com](https://license.desertant.com) for the current terms.
+All release assets are licensed under the Desert Ant Labs Source-Available License: [https://license.desertant.com](https://license.desertant.com).
